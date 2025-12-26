@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Privacy Policy – SafePaste</title>
+  <style>
+    :root{
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #5f6368;
+      --border: rgba(31,35,40,.12);
+      --link: #1a73e8;
+      --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+      --radius: 14px;
+      --max: 920px;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg: #0b0f14;
+        --card: #10161d;
+        --text: #e6edf3;
+        --muted: #9aa4af;
+        --border: rgba(230,237,243,.10);
+        --link: #8ab4f8;
+        --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.35);
+      }
+    }
+    *{ box-sizing: border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a{ color: var(--link); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+    header{ padding: 28px 18px 10px; }
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 18px 32px;
+    }
+    .hero{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 22px 18px;
+    }
+    h1{
+      margin: 0 0 6px;
+      font-size: 24px;
+      letter-spacing: -0.2px;
+    }
+    .meta{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    main{
+      margin-top: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 22px 8px;
+    }
+    h2{
+      font-size: 16px;
+      margin: 20px 0 8px;
+      letter-spacing: -0.1px;
+    }
+    p{ margin: 8px 0; }
+    ul{ margin: 8px 0 8px 20px; padding: 0; }
+    li{ margin: 6px 0; }
+    .callout{
+      border-left: 4px solid var(--link);
+      background: color-mix(in srgb, var(--link) 10%, transparent);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin: 10px 0 6px;
+    }
+    .small{
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer{
+      padding: 18px 0 6px;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+    }
+    code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="hero" role="banner" aria-label="Privacy Policy Header">
+        <h1>Privacy Policy – SafePaste</h1>
+        <p class="meta"><strong>Effective date:</strong> 2025-12-26</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main role="main">
+      <h2 id="overview">1. Overview</h2>
+      <p>
+        SafePaste is a browser extension that helps users prevent accidental sharing of sensitive information
+        by detecting and redacting sensitive content when the user pastes text into supported AI chat websites.
+        SafePaste operates locally in your browser.
+      </p>
+
+      <h2 id="processing">2. Data SafePaste Processes</h2>
+
+      <h2 id="pasted-text">2.1 Pasted text (user-generated content)</h2>
+      <p>
+        SafePaste processes paste events only when you actively paste content on supported sites.
+      </p>
+      <p>
+        When you trigger a paste action on a supported website, SafePaste temporarily processes the text provided
+        by the paste event to detect and optionally redact sensitive information (e.g., credentials, IPs, domains identifiers
+        patterns depending on your settings).
+      </p>
+      <p>
+        This processing happens locally on your device and is not sent to SafePaste servers
+        (SafePaste has no servers).
+      </p>
+
+      <h2 id="not-do">2.2 What SafePaste does NOT do</h2>
+      <ul>
+        <li>SafePaste does not continuously read your clipboard in the background.</li>
+        <li>SafePaste does not collect browsing history.</li>
+        <li>SafePaste does not record keystrokes.</li>
+        <li>SafePaste does not transmit pasted content to the developer or any third party.</li>
+      </ul>
+
+      <h2 id="storage">3. Storage (Local &amp; Sync)</h2>
+      <p>SafePaste stores only configuration settings required for the extension to function.</p>
+
+      <h2 id="synced">3.1 Synced settings (optional)</h2>
+      <p>
+        If you have Chrome Sync enabled, certain non-sensitive settings (such as enabled/disabled state,
+        detection toggles, and general configuration) may be stored via Chrome’s sync mechanism to keep settings
+        consistent across your devices.
+      </p>
+
+      <h2 id="local-only">3.2 Local-only settings (never synced)</h2>
+      <p>
+        Custom paste patterns you create are stored locally on the device (not synced), so they remain only on the
+        device where you created them.
+      </p>
+      <p>
+        You can remove all stored settings at any time by uninstalling the extension or clearing extension data in your browser.
+      </p>
+
+      <h2 id="sharing">4. Data Sharing</h2>
+      <p>SafePaste does not sell, share, or transmit your data to third parties.</p>
+
+      <div class="callout" role="note" aria-label="Third-party notice">
+        <p style="margin:0;">
+          <strong>Important:</strong> SafePaste processes paste events locally and aims to insert a redacted version of your
+          pasted text into supported sites. Once text is present on a third-party website (for example in its input field
+          or after you submit it), that website may process it according to its own privacy policy. SafePaste does not control,
+          and cannot access, how third-party websites store, use, or share the text after it is on their site.
+        </p>
+      </div>
+
+      <h2 id="analytics">5. Analytics</h2>
+      <p>
+        SafePaste does not include in-extension analytics or tracking.
+        The developer may view aggregate Chrome Web Store metrics (such as install counts) provided by Google in the developer dashboard.
+        These metrics are collected and provided by Google and do not include the content you paste.
+      </p>
+
+      <h2 id="permissions">6. Permissions</h2>
+      <p>
+        SafePaste requests only the permissions necessary to store your configuration settings and to run on the supported sites where it provides paste protection.
+      </p>
+
+      <h2 id="security">7. Security</h2>
+      <p>
+        Because SafePaste does not transmit pasted content off-device, sensitive text is handled locally.
+        If you enable diagnostics or debug logs, they remain on your device (e.g., in the browser console) and are not sent to the developer.
+      </p>
+
+      <h2 id="changes">8. Changes to this Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. The latest version will always be available at the policy URL
+        provided in the Chrome Web Store listing.
+      </p>
+
+      <h2 id="contact">9. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact:<br />
+        <strong>Email:</strong> <a href="mailto:SafePasteAi@gmail.com">SafePasteAi@gmail.com</a>
+      </p>
+      <footer>
+        © 2025 SafePaste. All rights reserved.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
